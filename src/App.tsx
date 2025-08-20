@@ -1,4 +1,4 @@
-import { ChangeEvent, useCallback, useMemo, useRef, useState } from 'react'
+import { type ChangeEvent, useCallback, useMemo, useState } from 'react'
 import './App.css'
 
 type TransitionName =
